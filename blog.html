@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Robin Spahn — Blog</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="site-top-bar" aria-hidden="true"></div>
+    <canvas id="background-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <img class="site-banner" src="website_banner.png" alt="Rainbow gradient banner" />
+    </header>
+
+    <main class="container">
+      <nav class="site-nav" aria-label="Site sections">
+        <a class="nav-link" href="index.html">About</a>
+        <a class="nav-link" href="portfolio.html">Portfolio</a>
+        <a class="nav-link active" aria-current="page" href="blog.html">Blog</a>
+        <a class="nav-link" href="contact.html">Contact Me</a>
+      </nav>
+
+      <section class="page-panel">
+        <h2>Blog</h2>
+        <p class="intro-text">
+          Browse recent reflections, tutorials, and project updates. Use the filters to focus on the
+          stories you want to read.
+        </p>
+        <form id="blog-filter-form" class="blog-filters" aria-label="Filter blog posts">
+          <label for="start-date">
+            Start date
+            <input type="date" id="start-date" name="start-date" />
+          </label>
+          <label for="end-date">
+            End date
+            <input type="date" id="end-date" name="end-date" />
+          </label>
+          <label for="tag-filter">
+            Tag
+            <select id="tag-filter" name="tag-filter">
+              <option value="">All tags</option>
+            </select>
+          </label>
+          <div class="filter-actions">
+            <button type="submit">Apply</button>
+            <button type="reset" class="secondary">Reset</button>
+          </div>
+        </form>
+        <div class="blog-grid" data-blog-grid></div>
+        <p class="empty-state" data-blog-empty hidden>No posts match your filters yet.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Robin Spahn. All rights reserved.</p>
+      <p>
+        <a class="admin-link" href="https://thompsongroups.robinspahn.com/" target="_blank" rel="noopener noreferrer">Thompson Groups Visualizer</a>
+        · <a class="admin-link" href="admin.html">Admin dashboard</a>
+      </p>
+    </footer>
+  </body>
+</html>

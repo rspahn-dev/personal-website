@@ -57,14 +57,15 @@ canvas#background-canvas {
   z-index: 1;
 }
 
-.tab-nav {
+.site-nav {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
   margin-bottom: 1.75rem;
 }
 
-.tab-button {
+.nav-link {
+  display: inline-block;
   border: none;
   border-radius: 999px;
   padding: 0.65rem 1.75rem;
@@ -72,29 +73,25 @@ canvas#background-canvas {
   font-weight: 600;
   background: var(--accent-soft);
   color: #ffffff;
+  text-decoration: none;
   cursor: pointer;
   transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.tab-button:hover {
+.nav-link:hover {
   background: var(--accent);
 }
 
-.tab-button.active {
+.nav-link.active {
   background: var(--accent-strong);
   transform: translateY(-2px);
 }
 
-.tab-panel {
-  display: none;
+.page-panel {
   background: var(--surface);
   border-radius: 18px;
   box-shadow: 0 16px 38px var(--shadow);
   padding: 2.25rem;
-}
-
-.tab-panel.active {
-  display: block;
 }
 
 h2 {
@@ -408,7 +405,7 @@ body.admin {
 }
 
 @media (max-width: 600px) {
-  .tab-panel {
+  .page-panel {
     padding: 1.75rem 1.5rem;
   }
 

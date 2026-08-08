@@ -386,38 +386,6 @@ function setCurrentYear() {
   }
 }
 
-function activateTab(target) {
-  const buttons = document.querySelectorAll("[data-tab-target]");
-  const panels = document.querySelectorAll("[data-tab-panel]");
-  buttons.forEach((button) => {
-    const isActive = button.dataset.tabTarget === target;
-    button.classList.toggle("active", isActive);
-    button.setAttribute("aria-selected", String(isActive));
-  });
-  panels.forEach((panel) => {
-    const isActive = panel.dataset.tabPanel === target;
-    panel.classList.toggle("active", isActive);
-    if (isActive) {
-      panel.removeAttribute("hidden");
-    } else {
-      panel.setAttribute("hidden", "");
-    }
-  });
-}
-
-function initTabs() {
-  const buttons = document.querySelectorAll("[data-tab-target]");
-  if (!buttons.length) return;
-  buttons.forEach((button) => {
-    button.addEventListener("click", () => {
-      const target = button.dataset.tabTarget;
-      if (target) {
-        activateTab(target);
-      }
-    });
-  });
-}
-
 function initBlogFilters() {
   const form = document.getElementById("blog-filter-form");
   if (!form) return;
@@ -698,7 +666,6 @@ function initParticles() {
 function initSite() {
   state = loadState();
   renderSite();
-  initTabs();
   initBlogFilters();
   setCurrentYear();
   bindAdminForms();
