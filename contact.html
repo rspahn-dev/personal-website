@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Robin Spahn — Contact</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="site-top-bar" aria-hidden="true"></div>
+    <canvas id="background-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <img class="site-banner" src="website_banner.png" alt="Rainbow gradient banner" />
+    </header>
+
+    <main class="container">
+      <nav class="site-nav" aria-label="Site sections">
+        <a class="nav-link" href="index.html">About</a>
+        <a class="nav-link" href="portfolio.html">Portfolio</a>
+        <a class="nav-link" href="blog.html">Blog</a>
+        <a class="nav-link active" aria-current="page" href="contact.html">Contact Me</a>
+      </nav>
+
+      <section class="page-panel">
+        <h2>Contact Me</h2>
+        <p class="intro-text">Reach out anytime. I love connecting with new collaborators.</p>
+        <div class="contact-icons" data-contact-list role="list">
+          <a class="contact-link" role="listitem" href="mailto:hello@example.com">
+            <span aria-hidden="true">📧</span>
+            <span>hello@example.com</span>
+          </a>
+          <a class="contact-link" role="listitem" href="https://instagram.com/yourhandle" target="_blank" rel="noopener noreferrer">
+            <span aria-hidden="true">📸</span>
+            <span>@yourhandle</span>
+          </a>
+          <a class="contact-link" role="listitem" href="https://facebook.com/yourprofile" target="_blank" rel="noopener noreferrer">
+            <span aria-hidden="true">📘</span>
+            <span>facebook.com/yourprofile</span>
+          </a>
+          <a class="contact-link" role="listitem" href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer">
+            <span aria-hidden="true">💼</span>
+            <span>linkedin.com/in/yourprofile</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Robin Spahn. All rights reserved.</p>
+      <p>
+        <a class="admin-link" href="https://thompsongroups.robinspahn.com/" target="_blank" rel="noopener noreferrer">Thompson Groups Visualizer</a>
+        · <a class="admin-link" href="admin.html">Admin dashboard</a>
+      </p>
+    </footer>
+  </body>
+</html>
