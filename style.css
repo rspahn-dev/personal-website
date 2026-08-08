@@ -43,6 +43,8 @@ canvas#background-canvas {
 
 .site-banner {
   width: 100%;
+  max-height: 320px;
+  object-fit: cover;
   display: block;
   border-bottom: 5px solid var(--accent);
 }
